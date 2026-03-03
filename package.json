@@ -1,0 +1,12 @@
+﻿{
+  "name": "locacao-salas-prototipo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prototipo web de locacao de salas e laboratorios com Node.js e PostgreSQL",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "db:setup": "node src/db/setup.js",
+    "db:reset": "node src/db/reset.js"
+  }
+}
